@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nova Gen AI – Building the Future, One Innovation at a Time.</title>
+<meta name="claude:search" content="Five-page website for Nova Gen AI, a website development, AI chatbot and business automation company in Doranda, Ranchi. Pages: Home, About, Services, Pricing with FAQ, and Contact with a form. Dark luxury technology look with electric blue glow and an animated 3D orb, like an international AI company site.">
+<style>
+:root{--bk:#050505;--ch:#111;--w:#fff;--g:#A1A1AA;--b:#3B82F6;--ln:#222;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bk);color:var(--w);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bk);z-index:60}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(5,5,5,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}
+.logo b{width:30px;height:30px;border-radius:9px;background:var(--b);display:grid;place-items:center;font-size:.95rem;box-shadow:0 0 18px rgba(59,130,246,.6)}
+.links{display:flex;gap:26px;font-size:.93rem;color:var(--g)}
+.links a:hover,.links a.act{color:var(--w)}
+.links a.act{box-shadow:0 2px 0 var(--b)}
+.burger{display:none;background:none;border:1px solid var(--ln);color:var(--w);border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid #2c2c2c;background:var(--ch);color:var(--w);cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--b)}
+.btn.p{background:var(--b);border-color:var(--b);box-shadow:0 0 26px rgba(59,130,246,.4)}
+.btn.p:hover{box-shadow:0 0 38px rgba(59,130,246,.65)}
+.btn.sm{padding:9px 16px;font-size:.88rem}
+.pg{display:none}.pg.on{display:block;animation:pin .5s ease}
+@keyframes pin{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+section{padding:84px 0}
+.eb{color:var(--b);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,6.4vw,4.4rem);line-height:1.05;letter-spacing:-.035em;margin:16px 0 18px}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.025em;line-height:1.15;margin:10px 0 14px}
+.lead{color:var(--g);font-size:1.1rem;max-width:600px}
+.ctr{text-align:center}.ctr .lead{margin:0 auto}
+.badge{display:inline-block;border:1px solid rgba(59,130,246,.5);color:#9cc0ff;background:rgba(59,130,246,.1);padding:6px 14px;border-radius:99px;font-size:.8rem}
+.hero{padding:70px 0 40px}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.stage{perspective:900px;display:grid;place-items:center;min-height:340px}
+.orb{position:relative;width:260px;height:260px;transform-style:preserve-3d;animation:spin 16s linear infinite}
+.orb i{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(59,130,246,.7);box-shadow:0 0 24px rgba(59,130,246,.35),inset 0 0 24px rgba(59,130,246,.2)}
+.orb i:nth-child(1){transform:rotateX(70deg)}.orb i:nth-child(2){transform:rotateY(70deg)}.orb i:nth-child(3){transform:rotateX(35deg) rotateY(35deg);border-color:rgba(255,255,255,.35);inset:22px}
+.orb u{position:absolute;inset:80px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#bcd5ff,var(--b) 45%,#0b1f4d);box-shadow:0 0 70px 14px rgba(59,130,246,.5);animation:pulse 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotateY(360deg) rotateX(20deg)}}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:42px}
+.card{background:var(--ch);border:1px solid var(--ln);border-radius:20px;padding:28px;transition:transform .25s,border-color .25s,box-shadow .25s;display:block}
+.card:hover{transform:translateY(-6px);border-color:rgba(59,130,246,.6);box-shadow:0 0 34px rgba(59,130,246,.18)}
+.card i{font-style:normal;font-size:1.7rem;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3)}
+.card h3{margin:16px 0 8px;font-size:1.15rem}.card p{margin:0;color:var(--g);font-size:.95rem}
+.card .more{display:inline-block;margin-top:14px;color:var(--b);font-weight:600;font-size:.9rem}
+.card ul{margin:14px 0 0;padding:0;list-style:none}.card li{color:var(--g);font-size:.92rem;padding:4px 0 4px 22px;position:relative}.card li::before{content:"›";position:absolute;left:4px;color:var(--b);font-weight:800}
+.card .btn{margin-top:18px}
+.demo{height:130px;border-radius:12px;margin-bottom:16px;border:1px solid var(--ln);background:#0b0b0b;padding:10px;display:flex;flex-direction:column;gap:7px;overflow:hidden}
+.demo s{display:block;height:8px;width:54px;background:linear-gradient(90deg,#333 0 8px,transparent 8px 14px,#333 14px 22px,transparent 22px 28px,#333 28px 36px,transparent 36px)}
+.demo em{flex:1;border-radius:8px;background:linear-gradient(135deg,var(--c),#0b0b0b)}
+.demo span{height:9px;border-radius:5px;background:#262626;width:70%}
+.tag{font-size:.72rem;color:var(--g);border:1px solid var(--ln);border-radius:99px;padding:3px 10px;display:inline-block}
+.band{background:var(--ch);border-block:1px solid var(--ln)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+.tl{margin-top:42px;border-left:2px solid var(--ln);padding-left:28px;display:flex;flex-direction:column;gap:30px}
+.tl div{position:relative}.tl div::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--b);box-shadow:0 0 14px var(--b)}
+.tl h3{margin:0 0 4px}.tl p{margin:0;color:var(--g)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:50px;align-items:stretch}
+.plan{position:relative;background:var(--ch);border:1px solid var(--ln);border-radius:24px;padding:34px 28px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.plan:hover{box-shadow:0 0 40px rgba(59,130,246,.2)}
+.plan.pop{border:1px solid var(--b);box-shadow:0 0 50px rgba(59,130,246,.28)}
+.plan .bd{position:absolute;top:-13px;left:50%;translate:-50% 0;background:var(--b);font-size:.72rem;font-weight:700;letter-spacing:.08em;padding:6px 16px;border-radius:99px;white-space:nowrap;animation:ring 2s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(59,130,246,.6)}70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.plan h3{margin:0;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+.pr{font-size:2.9rem;font-weight:800;letter-spacing:-.03em;margin:10px 0 4px}
+.plan ul{list-style:none;padding:0;margin:18px 0 26px;flex:1}
+.plan li{padding:9px 0 9px 28px;position:relative;border-bottom:1px solid var(--ln);font-size:.94rem}.plan li:last-child{border:0}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--b);font-weight:800}
+.plan .btn{width:100%}
+.note{margin-top:34px;border:1px dashed #333;border-radius:16px;padding:20px 24px;color:var(--g);font-size:.93rem}
+.note b{color:var(--w)}.note ul{margin:8px 0 0;padding-left:20px}
+details{background:var(--ch);border:1px solid var(--ln);border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{cursor:pointer;font-weight:600}details p{color:var(--g);margin:10px 0 0}
+.cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;margin-top:40px}
+.info{display:flex;flex-direction:column;gap:14px}
+.ib{background:var(--ch);border:1px solid var(--ln);border-radius:16px;padding:18px 20px}
+.ib small{color:var(--g);display:block}.ib a.t{font-size:1.2rem;font-weight:700}
+.map{border:1px dashed #333;border-radius:16px;min-height:150px;display:grid;place-items:center;text-align:center;color:var(--g);padding:20px;background:radial-gradient(circle at 50% 0,rgba(59,130,246,.12),transparent 70%)}
+form{background:var(--ch);border:1px solid var(--ln);border-radius:22px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .f{grid-column:span 2}form .h{grid-column:span 1}
+label{font-size:.82rem;font-weight:600;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #2c2c2c;background:var(--bk);color:var(--w);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--b);outline-offset:1px}
+textarea{min-height:110px;resize:vertical}
+.er{color:#ff7b7b;font-size:.78rem;min-height:1em;display:block;margin-top:4px}
+.ok{display:none;grid-column:span 2;background:rgba(59,130,246,.12);border:1px solid var(--b);border-radius:12px;padding:16px;font-size:.95rem}
+.ok.on{display:block}
+.cta{text-align:center;padding:90px 0;background:radial-gradient(60% 80% at 50% 100%,rgba(59,130,246,.22),transparent 70%)}
+footer{border-top:1px solid var(--ln);padding:36px 0;color:var(--g);font-size:.9rem}
+.fo{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.wa{position:fixed;right:18px;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:55;width:58px;height:58px;border-radius:50%;background:#25b866;display:grid;place-items:center;font-size:1.6rem;animation:rg 2.2s infinite}
+@keyframes rg{0%{box-shadow:0 0 0 0 rgba(37,184,102,.55)}70%{box-shadow:0 0 0 16px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.rv{opacity:0;translate:0 28px;transition:opacity .7s ease,translate .7s ease}.rv.in{opacity:1;translate:0 0}
+@media(max-width:860px){.burger{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bk);padding:14px 22px 20px;border-bottom:1px solid var(--ln);gap:14px}.links.open{display:flex}.hg,.two,.cg{grid-template-columns:1fr}.nav .btn.sm{display:none}section{padding:62px 0}.stage{min-height:300px}}
+@media(max-width:560px){form{grid-template-columns:1fr}form .f,form .h,.ok{grid-column:span 1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;translate:0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#home"><b>N</b>Nova Gen AI</a>
+<button class="burger" id="bg" aria-label="Menu">☰</button>
+<nav class="links" id="ln"><a href="#home" data-r="home">Home</a><a href="#about" data-r="about">About</a><a href="#services" data-r="services">Services</a><a href="#pricing" data-r="pricing">Pricing</a><a href="#contact" data-r="contact">Contact</a></nav>
+<a class="btn p sm" href="#contact">Get Started</a>
+</div></header>
+
+<main>
+<div class="pg" id="p-home">
+<section class="hero"><div class="wrap hg"><div>
+<span class="badge">Next Generation Digital Solutions</span>
+<h1>Transform Your Business with AI.</h1>
+<p class="lead">We create powerful digital experiences, intelligent AI solutions and modern websites that help businesses grow.</p>
+<div class="row"><a class="btn p" href="#services">Explore Our Services</a><a class="btn" href="#contact">Start Your Project</a></div>
+</div><div class="stage"><div class="orb"><i></i><i></i><i></i><u></u></div></div></div></section>
+<section class="band"><div class="wrap ctr"><div class="eb">Introduction</div><h2>Your Vision. Our Technology.</h2>
+<p class="lead">Nova Gen AI helps businesses improve their online presence with professional websites and online stores, and automate everyday operations with chatbots and smart workflows.</p></div></section>
+<section><div class="wrap"><div class="ctr"><div class="eb">Services</div><h2>What we do</h2></div><div class="grid" id="hs"></div></div></section>
+<section class="band"><div class="wrap"><div class="ctr"><div class="eb">Why Nova Gen AI</div><h2>Why choose us</h2></div><div class="grid" id="wy"></div></div></section>
+<section><div class="wrap"><div class="ctr"><div class="eb">Featured Projects</div><h2>Sample website designs</h2><p class="lead">These are sample demonstration designs, not real client projects.</p></div><div class="grid" id="dm"></div></div></section>
+<section class="cta"><div class="wrap"><h2>Ready to Build Something Extraordinary?</h2><div class="row" style="justify-content:center"><a class="btn p" href="#contact">Let's Talk</a></div></div></section>
+</div>
+
+<div class="pg" id="p-about">
+<section class="hero"><div class="wrap"><div class="eb">About Us</div><h1>We Build Technology That Moves Businesses Forward.</h1></div></section>
+<section class="band"><div class="wrap"><div class="eb">Our Story</div><h2>Technology made practical</h2>
+<p class="lead" style="max-width:760px">Nova Gen AI exists to help businesses adopt modern digital technology through websites, AI solutions and automation. We work with each client to turn everyday business needs into clear, useful digital tools.</p>
+<div class="two"><div class="card"><h3>Our Mission</h3><p>Make powerful digital technology accessible to businesses of every size.</p></div><div class="card"><h3>Our Vision</h3><p>Become a trusted technology partner for businesses around the world.</p></div></div></div></section>
+<section><div class="wrap"><div class="ctr"><div class="eb">Our Values</div><h2>What guides our work</h2></div><div class="grid" id="vl"></div></div></section>
+<section class="band"><div class="wrap"><div class="eb">Our Approach</div><h2>From idea to launch</h2>
+<div class="tl"><div><h3>1. Understand</h3><p>We learn about your business, goals and requirements.</p></div><div><h3>2. Create</h3><p>We design and build a solution tailored to those needs.</p></div><div><h3>3. Deliver</h3><p>We launch your digital experience and stay available to support you.</p></div></div></div></section>
+<section class="cta"><div class="wrap"><h2>Have an Idea? Let's Make It Real.</h2><div class="row" style="justify-content:center"><a class="btn p" href="#contact">Contact Us</a></div></div></section>
+</div>
+
+<div class="pg" id="p-services">
+<section class="hero"><div class="wrap"><div class="eb">Services</div><h1>Digital solutions built around your business.</h1><p class="lead">From websites and online stores to chatbots and automation.</p></div></section>
+<section class="band"><div class="wrap"><div class="grid" id="sv"></div></div></section>
+</div>
+
+<div class="pg" id="p-pricing">
+<section class="hero"><div class="wrap ctr"><div class="eb">Pricing</div><h1>Clear pricing for every stage.</h1><p class="lead">Choose the package that fits your project.</p></div></section>
+<section style="padding-top:20px"><div class="wrap"><div class="plans" id="pl"></div>
+<div class="note"><b>Important pricing information</b><ul><li>Domain and hosting charges may be extra.</li><li>Third-party integrations may have additional charges.</li><li>Maintenance is available separately.</li><li>Final pricing depends on project requirements.</li></ul></div></div></section>
+<section class="band"><div class="wrap" style="max-width:820px"><div class="ctr"><div class="eb">FAQ</div><h2>Pricing questions</h2></div><div id="fq"></div></div></section>
+</div>
+
+<div class="pg" id="p-contact">
+<section class="hero"><div class="wrap"><div class="eb">Contact</div><h1>Let's Create Something Amazing Together.</h1><p class="lead">Tell us about your business and project. Let's find the right digital solution for you.</p></div></section>
+<section style="padding-top:10px"><div class="wrap"><div class="cg">
+<div class="info">
+<div class="ib"><small>Company</small><b>Nova Gen AI</b></div>
+<div class="ib"><small>Phone / WhatsApp</small><a class="t" href="tel:+919798847319">+91 9798847319</a></div>
+<div class="ib"><small>Location</small>Doranda, Ranchi, Jharkhand, India.</div>
+<div class="ib"><small>Email</small><a class="t" style="font-size:1.05rem" href="mailto:nova.gen.ai@novagenai.in">nova.gen.ai@novagenai.in</a></div>
+<div class="row" style="margin:0"><a class="btn p" href="tel:+919798847319">📞 Call Now</a><a class="btn" href="https://wa.me/919798847319?text=Hello%20Nova%20Gen%20AI%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">💬 WhatsApp</a></div>
+<div class="map"><div><div style="font-size:1.8rem">🗺️</div>Google Maps location: Doranda, Ranchi<br><a class="btn sm" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=Doranda%2C%20Ranchi%2C%20Jharkhand" target="_blank" rel="noopener">Open in Google Maps</a></div></div>
+</div>
+<form id="f" novalidate>
+<div class="h"><label for="n">Full Name</label><input id="n" autocomplete="name"><span class="er" id="e-n"></span></div>
+<div class="h"><label for="bn">Business Name</label><input id="bn"><span class="er"></span></div>
+<div class="h"><label for="em">Email Address</label><input id="em" type="email" autocomplete="email"><span class="er" id="e-em"></span></div>
+<div class="h"><label for="ph">Phone Number</label><input id="ph" type="tel" autocomplete="tel"><span class="er" id="e-ph"></span></div>
+<div class="h"><label for="sv2">Service Required</label><select id="sv2"></select><span class="er" id="e-sv2"></span></div>
+<div class="h"><label for="bu">Budget</label><select id="bu"><option value="">Select budget</option><option>Under ₹20,000</option><option>₹20,000 – ₹35,000</option><option>₹35,000 – ₹50,000</option><option>₹50,000+</option><option>Not sure yet</option></select><span class="er"></span></div>
+<div class="f"><label for="ms">Project Description</label><textarea id="ms"></textarea><span class="er" id="e-ms"></span></div>
+<div class="f"><button class="btn p" style="width:100%" type="submit">Send Enquiry</button></div>
+<div class="ok" id="ok"></div>
+</form></div></div></section>
+<section class="cta"><div class="wrap"><h2>Have an Idea? Let's Make It Real.</h2><div class="row" style="justify-content:center"><a class="btn p" href="tel:+919798847319">Call +91 9798847319</a></div></div></section>
+</div>
+</main>
+
+<footer><div class="wrap fo"><div><b style="color:var(--w)">Nova Gen AI</b><br>Building the Future, One Innovation at a Time.<br>Doranda, Ranchi, Jharkhand, India.</div><div><a href="tel:+919798847319">📞 +91 9798847319</a><br><a href="https://wa.me/919798847319" target="_blank" rel="noopener">💬 WhatsApp</a><br><a href="mailto:nova.gen.ai@novagenai.in">✉️ nova.gen.ai@novagenai.in</a><br>© <span id="y">2026</span> Nova Gen AI</div></div></footer>
+<a class="wa" href="https://wa.me/919798847319?text=Hello%20Nova%20Gen%20AI%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var S=[['🖥️','Website Development','Modern, responsive and professional websites for businesses.',['Business websites','Portfolio websites','Landing pages','Custom websites']],
+['🛒','E-commerce Development','Professional online stores to help businesses sell products online.',['Product pages','Shopping cart','Checkout','Payment gateway integration','Order management']],
+['🤖','AI Chatbot Development','Intelligent chatbots to answer customer questions and assist businesses.',[]],
+['💬','WhatsApp Automation','Help businesses manage customer communication and automate approved workflows.',[]],
+['⚙️','Business Automation','Automate repetitive business tasks and improve operational efficiency.',[]],
+['✨','Custom AI Solutions','Create custom AI-powered solutions according to business requirements.',[]]];
+var W=[['🚀','Modern Technology','Current tools and clean, fast builds.'],['🎯','Custom Solutions','Built around your business, not a template.'],['📱','Responsive Design','Looks right on phones, tablets and desktops.'],['⚡','Smart Automation','Reduce repetitive everyday work.'],['🤝','Professional Approach','Clear communication from start to finish.'],['🛟','Dedicated Support','Help when you need it after launch.']];
+var V=[['💡','Innovation','Exploring better ways to solve problems.'],['🎨','Creativity','Original design that stands out.'],['🏅','Quality','Careful work in every detail.'],['🔍','Transparency','Clear scope, pricing and progress.'],['❤️','Customer Focus','Your goals guide every decision.']];
+var D=[['Restaurant website','#3B82F6'],['Clinic website','#14b8a6'],['Online store','#8b5cf6']];
+var P=[['Starter Website','₹20,000',['Up to 5 pages','Responsive website design','Contact form','Basic SEO setup','WhatsApp integration','Modern user interface'],'Get Started','Website Development',0],
+['Business Website','₹35,000',['Up to 10 pages','Premium custom design','Advanced animations','SEO setup','WhatsApp integration','Business-focused features','Professional UI/UX'],'Choose Business Plan','Website Development',1],
+['Premium E-Commerce','₹50,000',['Complete online store','Product management','Shopping cart','Checkout functionality','Payment gateway integration','Order management','Responsive premium design'],'Start Your Store','E-commerce Development',0]];
+var Q=[['How long does website development take?','Timelines depend on the number of pages and features. We share an estimate once we understand your requirements.'],['Can I request custom features?','Yes. Tell us what you need and we will discuss it and confirm any change in scope and price.'],['Is domain and hosting included?','No. Domain and hosting charges may be extra.'],['Do you provide maintenance?','Yes, maintenance is available separately.'],['How can I start a project?','Call or WhatsApp +91 9798847319, email nova.gen.ai@novagenai.in, or send an enquiry from the Contact page.']];
+function card(a,t){return '<div class="card rv"><i>'+a[0]+'</i><h3>'+a[1]+'</h3><p>'+a[2]+'</p>'+(t||'')+'</div>'}
+$('hs').innerHTML=S.map(function(s){return '<a class="card rv" href="#services"><i>'+s[0]+'</i><h3>'+s[1]+'</h3><p>'+s[2]+'</p><span class="more">Learn More →</span></a>'}).join('');
+$('wy').innerHTML=W.map(function(x){return card(x)}).join('');
+$('vl').innerHTML=V.map(function(x){return card(x)}).join('');
+$('dm').innerHTML=D.map(function(d){return '<div class="card rv"><div class="demo" style="--c:'+d[1]+'"><s></s><em></em><span></span></div><h3>'+d[0]+'</h3><span class="tag">Sample demonstration</span></div>'}).join('');
+$('sv').innerHTML=S.map(function(s){return '<div class="card rv"><i>'+s[0]+'</i><h3>'+s[1]+'</h3><p>'+s[2]+'</p>'+(s[3].length?'<ul>'+s[3].map(function(b){return '<li>'+b+'</li>'}).join('')+'</ul>':'')+'<a class="btn p sm" href="#contact" data-svc="'+s[1]+'">Discuss Your Project</a></div>'}).join('');
+$('pl').innerHTML=P.map(function(p){return '<div class="plan rv'+(p[5]?' pop':'')+'">'+(p[5]?'<div class="bd">⭐ POPULAR PLAN</div>':'')+'<h3>'+p[0]+'</h3><div class="pr">'+p[1]+'</div><ul>'+p[2].map(function(b){return '<li>'+b+'</li>'}).join('')+'</ul><a class="btn'+(p[5]?' p':'')+'" href="#contact" data-svc="'+p[4]+'" data-note="'+p[0]+' – '+p[1]+'">'+p[3]+'</a></div>'}).join('');
+$('fq').innerHTML=Q.map(function(q){return '<details><summary>'+q[0]+'</summary><p>'+q[1]+'</p></details>'}).join('');
+$('sv2').innerHTML='<option value="">Select a service</option>'+S.map(function(s){return '<option>'+s[1]+'</option>'}).join('');
+$('y').textContent=new Date().getFullYear();
+document.addEventListener('click',function(e){var a=e.target.closest('[data-svc]');if(a){$('sv2').value=a.getAttribute('data-svc');var n=a.getAttribute('data-note');if(n&&!$('ms').value)$('ms').value='I am interested in the '+n+' plan.'}});
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1}):null;
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=((i%3)*.1)+'s';if(io)io.observe(el);else el.classList.add('in')});
+var R=['home','about','services','pricing','contact'];
+function route(){var h=(location.hash||'#home').slice(1);if(R.indexOf(h)<0)h='home';
+R.forEach(function(r){$('p-'+r).classList.toggle('on',r===h)});
+document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('act',a.getAttribute('data-r')===h)});
+$('ln').classList.remove('open');window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+$('bg').addEventListener('click',function(){$('ln').classList.toggle('open')});
+function err(k,m){$('e-'+k).textContent=m;return !m}
+$('f').addEventListener('submit',function(ev){ev.preventDefault();
+var n=$('n').value.trim(),em=$('em').value.trim(),ph=$('ph').value.replace(/[\s()+-]/g,''),sv=$('sv2').value,ms=$('ms').value.trim(),ok=true;
+ok=err('n',n.length<2?'Please enter your full name.':'')&&ok;
+ok=err('em',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)?'':'Please enter a valid email address.')&&ok;
+ok=err('ph',/^\d{10,13}$/.test(ph)?'':'Please enter a valid phone number.')&&ok;
+ok=err('sv2',sv?'':'Please choose a service.')&&ok;
+ok=err('ms',ms.length<10?'Please describe your project (at least 10 characters).':'')&&ok;
+if(!ok)return;
+var t='Hello Nova Gen AI,\nName: '+n+(($('bn').value.trim())?'\nBusiness: '+$('bn').value.trim():'')+'\nEmail: '+em+'\nPhone: '+$('ph').value.trim()+'\nService: '+sv+($('bu').value?'\nBudget: '+$('bu').value:'')+'\nProject: '+ms;
+var u='https://wa.me/919798847319?text='+encodeURIComponent(t);
+var o=$('ok');o.textContent='Thank you, '+n+'. Your enquiry is ready in WhatsApp. Please tap Send there so it reaches Nova Gen AI. You can also call +91 9798847319.';o.classList.add('on');
+var w=window.open(u,'_blank','noopener');if(!w)o.innerHTML+=' <a href="'+u+'" target="_blank" rel="noopener" style="color:var(--b);font-weight:700">Open WhatsApp</a>';
+});
+</script>
+</body>
+</html>
